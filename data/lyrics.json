@@ -1,0 +1,12 @@
+{
+    "song1": {
+      "title": "Electronic Chill",
+      "audio": "assets/audio/song1.mp3",
+      "lyrics": [
+        { "time": 0, "text": "🎵 (Intro) 🎵" },
+        { "time": 5, text: "Welcome to the Karaoke Stage" },
+        { "time": 10, text: "The music is flowing through you" },
+        { "time": 15, text: "Sing every word with pride!" }
+      ]
+    }
+  }

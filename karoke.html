@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Karaoke App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🎤 Karaoke Pro</h1>
+        <p>Select a track and start singing!</p>
+    </header>
+    
+    <select id="track-select">
+        <option value="">-- Select Song --</option>
+        <option value="song1">Electronic Flow (Demo)</option>
+    </select>
+
+    <div id="lyrics-container">
+        <div id="lyrics-list">
+            <p class="placeholder">Choose a song to see lyrics...</p>
+        </div>
+    </div>
+
+    <canvas id="visualizer"></canvas>
+
+    <div class="player-wrapper">
+        <audio id="audio-player" controls crossorigin="anonymous"></audio>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
