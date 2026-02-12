@@ -1,4 +1,4 @@
-# 🎤 Karaoke app
+# 🎤 Karaoke Pro
 
 A web-based karaoke application that plays songs with synchronized lyrics and a real-time audio visualizer.
 
