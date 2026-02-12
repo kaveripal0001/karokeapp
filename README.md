@@ -30,6 +30,4 @@ A web-based karaoke application that plays songs with synchronized lyrics and a 
 - JavaScript
 - Web Audio API
 
-## 📌 License
 
-MIT
